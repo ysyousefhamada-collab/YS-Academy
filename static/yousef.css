@@ -1,0 +1,365 @@
+.menue
+{
+    width : 200px;
+    height: 100vh;
+    background-color : #0d1117;
+    flex-direction : column;
+    overflow : hidden;
+    display : flex;
+    border-right : 1px solid #3b82f6;
+    gap : 30px;
+}
+.menue a
+{
+    color : white;
+    text-decoration : none;
+    padding : 15px;
+}
+body
+{
+    display : flex;
+    margin : 0;
+    background-image :url("/static/images/logo.png");
+    background-color: #000000;
+    background-size : contain;
+    background-position : center;
+    background-repeat : no-repeat;
+    background-attachment : fixed;
+    color : white;
+
+
+}
+.menue.closed
+{
+    width : 0;
+}
+.course-card
+{
+    width : 250px;
+    border-radius : 10px;
+    border : 1px solid #ccc;
+    padding : 15px;
+    margin : 20px;
+    align-self : flex-start;
+}
+.course-card img
+{
+    width : 100%;
+    height : 180px;
+    object-fit : cover;
+}
+.card
+{
+    width :250px;
+    border-radius : 10px;
+    border : 1px solid #ccc;
+    padding : 15px;
+    margin : 20px;
+    align-self : flex-start;
+}
+
+.card img
+{
+    width : 100px;
+    height : 180px;
+    object-fit : cover;
+}
+#button1
+{
+    background-color : #0d1117;
+    color : #38bdf8;
+    border : 1px solid #38bdf8;
+    border-radius : 8px;
+    padding : 10px 15px;
+    margin : 10px;
+    align-self : flex-start;
+    cursor : pointer;
+}
+#y
+{
+    flex : 1;
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+    justify-content : flex-start;
+    padding-top : 40px;
+    gap : 15px;
+}
+
+
+.dev-section
+{
+    background-color : rgba(13, 17, 23, 0.88);
+    border: 1px solid #38bdf8;
+    border-radius : 12px;
+    padding : 25px;
+    margin : 20px auto;
+    width : 90%;
+    max-width : 850px;
+    box-sizing : border-box;
+    text-align : right;
+    display :  block;
+    direction : ltr;
+    text-align: left;
+}
+.profile-img
+{
+    width : 150px;
+    height : 150px;
+    border-radius : 50%;
+    object-fit : cover;
+    border : 3px solid #38bdf8;
+}
+
+.gallery img
+{
+    width : 220px;
+    height : 250px;
+    object-fit : cover;
+    border-radius : 10px;
+    margin : 10px;
+    border : 1px solid #38bdf8;
+}
+
+.certificates img
+{
+     object-fit : contain;
+    width : calc(50% - 20px);
+    min-width : 280px;
+    height : auto;
+    background-color :  white;
+    border-radius : 10px;
+    margin: 10px;
+    border:  2px solid #38bdf8;
+    padding : 8px;
+    transition : transform 0.2s;
+}
+
+
+.allsections
+{
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+    width : 100%;
+}
+
+.certificates
+{
+    display : flex;
+    flex-wrap : wrap;
+    justify-content : center;
+    gap : 22px;
+    margin-top : 15px;
+}
+
+.certificates img:hover
+{
+    transform : scale(1.03);
+}
+
+.login
+{
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    min-height : 75vh;
+    width : 100%;
+}
+.i
+{
+    background-color : rgba(13, 17, 23, 0.88);
+    border : 1px solid #38bdf8;
+    border-radius : 15px;
+    padding : 40px 30px;
+    width : 90%;
+    max-width : 400px;
+    display : flex;
+    flex-direction : column;
+    gap : 20px;
+    box-shadow : 0 0 25px rgba(56, 189, 248, 0.2);
+}
+
+.i h2
+{
+    color : #38bdf8;
+    text-align : center;
+    margin-bottom : 10px;
+    font-size : 28px;
+}
+
+.i input
+{
+    background-color : #161b22;
+    border : 1px solid #30363d;
+    border-radius : 8px;
+    padding : 14px  16px;
+    color : #ffffff;
+    font-size : 16px;
+    outline : none;
+    transition : border-color 0.3s, box-shadow 0.3s;
+}
+.i input:focus
+{
+    border-color : #38bdf8;
+    box-shadow : 0 0 8px rgba(56, 189, 248, 0.4);
+
+}
+.i button
+{
+    background-color : #38bdf8;
+    color : #0d1117;
+    font-weight : bold;
+    font-size : 18px;
+    padding : 12px;
+    border : none;
+    border-radius : 8px;
+    cursor : pointer;
+    margin-top : 10px;
+    transition : background-color 0.3s,transform 0.2s;
+}
+
+.i button:hover
+{
+    background-color : #7dd3fc;
+    transform : translateY(-2px);
+}
+
+.d
+{
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    width : 100%;
+    padding : 30px 15px;
+    box-sizing : border-box;
+}
+.p
+{
+    background-color : rgba(13, 17, 23, 0.88);
+    border : 1px solid #38bdf8;
+    border-radius : 15px;
+    padding : 30px;
+    width : 90%;
+    max-width : 650px;
+    text-align : center;
+    box-shadow : 0 0 25px rgba(56, 189, 248, 0.2);
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+    gap : 20px;
+
+}
+
+.p h1
+{
+    color: #38bdf8;
+    font-size : 28px;
+    margin : 0;
+}
+
+.p img
+{
+    width : 100%;
+    max-width : 450px;
+    max-height : 300px;
+    object-fit : cover;
+    border-radius : 10px;
+    border : 2px solid #38bdf8;
+}
+
+.p p
+{
+    color : #e2e8f0;
+    font-size : 18px;
+    line-height : 1.6;
+    margin : 0;
+}
+
+.p button
+{
+    background-color : #38bdf8;
+    color : #0d1117;
+    font-weight : 18px;
+    padding : 12px 30px;
+    border : none;
+    border-radius : 8px;
+    cursor : pointer;
+    transition : bavkground-color 0.3s, transform 0.2s;
+
+}
+
+.p button:hover
+{
+    background-color : #7dd3fc;
+    transform : translateY(-2px);
+}
+.i select
+{
+    background-color : #161b22;
+    border : 1px solid #30363d;
+    border-radius : 8px;
+    padding : 14px 16px;
+    color : #ffffff;
+    font-size : 16px;
+    outline : none;
+    cursor : pointer;
+    transition : border-color 0.3s, back-shadow 0.3s;
+}
+
+.i select :focus
+{
+    border-color : #38bdf8;
+    box-shadow : 0 0 8px rgba(56, 189, 248, 0.4);
+}
+
+.course-price
+{
+    text-align : center;
+    color : #e2e8f0;
+    font-size : 20px;
+    margin : -10px 0 5px 0;
+}
+
+.course_price span
+{
+    color: #38bdf8;
+    font-weight : bold;
+}
+.course-content
+{
+    background-color : #161b22;
+    border-left : 4px solid #38bdf8;
+    border-radius : 10px;
+    padding : 25px;
+    text-align : left;
+    direction : ltr;
+    width : 100%;
+    box-sizing : border-box;
+    margin : 15px 0;
+}
+
+.course-content h2
+{
+    color : #38bdf8;
+    font-size : 20px;
+    margin-top : 20px;
+    margin-bottom : 8px;
+}
+.course_content h2:first-child
+{
+    margin-top : 0;
+}
+
+.course-count p, .course-content li
+{
+    color : #cbd5e1;
+    font-size : 16px;
+    line-height : 1.7;
+}
+
+.course-content ul
+{
+    padding-left : 20px;
+    margin-bottom : 15px;
+}
