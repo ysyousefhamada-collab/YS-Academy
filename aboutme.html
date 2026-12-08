@@ -1,0 +1,20 @@
+{% extends "main.html" %}
+{% block title %}
+   about me
+{% endblock %}
+{% block main %}
+<form method="get" class="card">
+    {% for user in users %}
+    <h2>user name : {{user['username']}}</h2>
+    <h2>Full name : {{user['fullname']}}</h2>
+    {% endfor %}
+    {% for course in courses %}
+     <img src="{{course['image']}}" alt="{{course['coursename']}}">
+    <p>Course name :{{course['coursename']}}</p>
+    <ul>
+    <li>{{course['about_the_course']}}</li></ul>
+    <p>The price :{{course['price']}}</p>
+    <p>your progress : {{course['progress']}}</p>
+{% endfor %}
+</form>
+{% endblock %}

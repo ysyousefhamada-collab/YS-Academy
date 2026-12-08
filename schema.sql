@@ -1,0 +1,26 @@
+CREATE TABLE users (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    fullname TEXT NOT NULL,
+    username TEXT NOT NULL UNIQUE,
+     password TEXT NOT NULL
+);
+CREATE TABLE courses (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    coursename TEXT NOT NULL,
+    about_the_course TEXT NOT NULL,
+    price INTEGER NOT NULL,
+    image TEXT NOT NULL
+);
+CREATE TABLE payments (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    date DATETIME DEFAULT CURRENT_TIMESTAMP,
+    price INTEGER NOT NULL,
+    course_id INTEGER NOT NULL,
+    user_id INTEGER NOT NULL
+);
+CREATE TABLE enrollments (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    progress INTEGER DEFAULT  0,
+    course_id INTEGER NOT NULL,
+    user_id   INTEGER NOT NULL
+);

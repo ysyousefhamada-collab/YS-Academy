@@ -1,0 +1,22 @@
+{% extends "main.html" %}
+{% block title %}
+    courses
+{% endblock %}
+{% block main %}
+{% for course in courses %}
+<div class="course-card">
+    <img src="{{course['image']}}" alt="{{course['coursename']}}">
+    <h2>course name :{{ course['coursename'] }}</h2>
+    <ul>
+        <li>about the course{{ course['about_the_course'] }}</li>
+    </ul>
+    <p> the price :{{ course['price'] }}</p>
+    {% if course['id'] in enrolled_ids %}
+    <a href="/course?id={{course['id']}}">Go to course</a>
+    {% else %}
+    <a href="/pay?course_id={{course['id']}}" class="pay-btn">pay</a>
+    {% endif %}
+
+</div>
+{% endfor %}
+{% endblock %}
