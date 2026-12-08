@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/static/yousef.css">
+    <title>
+        YS Academy : {% block title %}{% endblock %}
+    </title>
+</head>
+<body>
+    <button id="button1">&#9776;</button>
+ <nav class="menue">
+    <a href="/">
+     Home Page
+    </a>
+    <a href="/courses">
+        Courses
+    </a>
+    <a href="/aboutme">
+        About Me
+    </a>
+    <a href="/aboutthedeveloper">
+        About the developer
+    </a>
+        {% if session["user_id"] %}
+        <a href="/logout">
+            Log Out
+    </a>
+    {% else %}
+    <a href="/login">
+        Log In
+    </a>
+    <a href="/createaccount">Create a new account
+    </a>
+    {% endif %}
+</nav>
+ {% block main %}
+ {% endblock %}
+ <script src="/static/scripts.js"></script>
+ </body>
+</html>

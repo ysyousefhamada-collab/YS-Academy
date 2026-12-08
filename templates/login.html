@@ -1,0 +1,16 @@
+{% extends "main.html" %}
+{% block title %}
+   Log in
+{% endblock %}
+{% block main %}
+<div class="login">
+<form action="/login" method="post" class="i">
+    <input autofocuse placeholder="YS: username" name="username" type="text">
+    <input placeholder="YS: password" name="password" type="password">
+    <button type="submit">Log In</button>
+    {% if error %}
+    <h1>{{error}}</h1>
+    {% endif %}
+</form>
+</div>
+{% endblock %}

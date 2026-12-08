@@ -1,0 +1,24 @@
+{% extends "main.html" %}
+{% block title %}
+     pay
+{% endblock %}
+{% block main %}
+<div class="login">
+    <form action="/pay" method="post" class="i">
+        <h2>{{course['coursename']}}</h2>
+<h2>{{course['price']}}</h2>
+<p class="course-price">Price: <span>{{course['price']}}EGP</span></p>
+    <input type="hidden" name="course_id" value="{{course['id']}}">
+    <select name="payment_method" required>
+    <option value="" disabled selected>The ways to buy</option>
+     <option value="Vodafone Cash">Vodafone Cash</option>
+     <option value="Instapay">Instapay</option>
+      <option value="Credit Card">Credit Card</option>
+     <option  value="Orange Cash">Orange Cash</option>
+      <option  value="Fawory Pay">Fawory Pay</option>
+    </select>
+    <input type="number" name="amount"placeholder="write the cash you will pay" required>
+    <button type="submit">Confirm payment</button>
+</form>
+</div>
+{% endblock %}

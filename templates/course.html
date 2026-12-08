@@ -1,0 +1,34 @@
+{% extends "main.html" %}
+{% block title %}
+   Course
+{% endblock %}
+{% block main %}
+<div class="d">
+  <div class="p">
+ <h1>{{course['coursename']}}</h1>
+ <img src="{{course['image']}}">
+ <p>{{course['about_the_course']}}</p>
+ <div class="course-content">
+  <h2>1. What is a Computer?</h2>
+  <p>A computer is an electronic device that processes information,or data. It has the ability to store,retrieve, and process data. You can use a computer to type documents, send email, play games, and browse the web.</p>
+
+  <h2>2. Hardware VS Software</h2>
+  <p><strong>Hardware</strong> is any part of your computer that has a physical strucure, such as the keboard,mouse,monitor,and internal components like the CPU and RAM. <strong>Software</strong> is any set of instructions that tells the hardware what to do and how to do it,such as web browsers,games,and operating systems.</p>
+
+   <h2>3.Main Components of a Computer</h2>
+   <ul>
+    <li><strong>CPU (Central processing Unit):</strong> Known as the brain of the computer; it carries out commands and calculations.</li>
+    <li><strong>RAM (Random Access Memory):</strong>Short-term memory that stores data the computer is currently using.</li>
+    <li><strong>Storage (Hard Drive / SSD):</strong> Long-term storage where your files, photos, and programs are saved permanently.</li>
+  </ul>
+  <h2>4. Operating Systems & Binary</h2>
+  <p>An Operating System (like windows,macOS, or Linux) manages all of the software and hardware on the computer. At the lowest level, computers understand everything using<strong>Binary code</strong>,wchich consists only of 0s and 1s.</p>
+</div>
+
+<form action="/course" method="post">
+  <input type="hidden" name="course_id" value="{{course['id']}}">
+  <button type="submit">Complete Course</button>
+</form>
+</div>
+</div>
+{% endblock %}
